@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3a0f22">
+  <title>Uma pergunta especial 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- fundo: foto + degradê -->
+  <div class="bg" aria-hidden="true">
+    <img src="assets/foto.jpeg" alt="">
+  </div>
+  <div class="vinheta" aria-hidden="true"></div>
+  <div class="ambiente" id="ambiente" aria-hidden="true"></div>
+
+  <!-- retrato em moldura (só aparece em telas largas) -->
+  <figure class="retrato" aria-hidden="true">
+    <img src="assets/foto.jpeg" alt="">
+  </figure>
+
+  <button type="button" id="som" class="som" aria-label="Pausar música" title="Música">
+    <span class="som-ico">🔊</span>
+  </button>
+
+  <main class="card" id="card">
+    <p class="selo">para você</p>
+
+    <div class="texto">
+      <p class="mensagem">Há muito tempo eu escutei que encontrar a pessoa certa é igual a sintonizar um rádio. Às vezes se apresenta difícil e cheio de ruídos, mas, quando encontramos aquela pessoa, o olhar, o riso e qualquer assunto se tornam a mais bela canção, e não importa.</p>
+      <p class="mensagem">Eu amo que posso conversar sobre tudo com você, e a nossa combinação ultrapassa até as melhores coincidências cinematográficas kkkkkk. E eu sou muito feliz de ter achado uma pessoa tão incrível, conversadeira, amável, engraçada, espontânea e gentil como você.</p>
+    </div>
+
+    <div class="divisor" aria-hidden="true"><span>♥</span></div>
+
+    <h1 class="pergunta">Você quer namorar comigo?</h1>
+
+    <div class="botoes">
+      <button type="button" id="sim" class="btn btn-sim">Sim 💖</button>
+      <button type="button" id="nao" class="btn btn-nao">Não</button>
+    </div>
+    <p class="dica" id="dica" aria-live="polite"></p>
+  </main>
+
+  <audio id="trilha" src="assets/trilha.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
